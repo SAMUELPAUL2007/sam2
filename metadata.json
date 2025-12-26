@@ -1,0 +1,8 @@
+
+{
+  "name": "SamOS - Futuristic Hub",
+  "description": "A high-end, futuristic multi-tool application featuring a music player, a library of 10+ addictive games, and Sam, an advanced AI assistant powered by Gemini 3 Pro.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
